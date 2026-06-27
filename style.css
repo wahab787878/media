@@ -1,0 +1,160 @@
+/* @media only screen and (max-width:300px)
+
+{ body{
+    background-color: blue
+};
+
+}
+@media only screen and (min-width:301px) and (max-width:400px) 
+
+{ body{
+    background-color: red
+};
+
+}
+
+
+
+@media only screen and (min-width:401px) and (max-width:500px) 
+
+{ body{
+    background-color: rgb(191, 0, 255)
+};
+
+}
+@media only screen and (min-width:501px) and (max-width:600px)
+
+{ body{
+    background-color: green
+};
+
+}
+@media only screen and (min-width:601px) and (max-width:700px) 
+
+{ body{
+    background-color: rgb(249, 38, 186)
+};
+
+}
+@media only screen and (min-width:701px) and (max-width:800px) 
+
+{ body{
+    background-color: rgb(255, 153, 0)
+};
+
+}
+@media only screen and (min-width:801px)
+
+{ body{
+    background-color: purple
+};
+
+} */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+/* body{
+    background-color: rgb(142, 245, 142);
+    padding: 30px;
+}
+.container{
+   display:grid;
+    grid-template-columns: (5,1f);
+  gap: 20px;
+  width: 300px;
+
+}
+.card{
+    background-color: aliceblue;
+    border-radius:20px ;
+    box-shadow: 0px 15px 15px grey;
+    padding:20px;
+    overflow:hidden;
+    transform: 15s;
+    
+
+
+}
+.card:hover{
+    transform: translateY(-4px);
+}
+img {
+    width: 100%;
+}
+.content{
+    padding: 20px;
+} */
+
+
+ .container{
+    width: 98.5%;
+    background-color: #1e3a8c;
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 10px;
+    align-items: center;
+
+}
+.menu>ul{
+    display: flex;
+    gap: 40px;
+    list-style: none;
+    align-items: center;
+
+}
+.logo{
+    color: orangered;
+    font-size: 30px;
+    padding: 15px;
+}
+ul>li{
+    font-size: 20px;
+    color: white;
+    font-weight: bold;
+    width: 100px;
+    text-align: center;
+
+}
+ul>li:hover{
+    background-color:orangered ;
+    width: 100px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.search-bar{
+    padding: 10px;
+   
+    background-color: #1e3a8c;
+    color: white;
+    border-radius: 20px;
+    border:none     ;
+}
+input{
+    border: 2px solid white;
+    outline: none;
+    background-color: transparent;
+    color: white;
+    font-size: 20px;
+    height: 30px;
+    border-radius: 20px;
+    padding: 10px;
+}
+.search-bar input:focus{
+    background-color: orangered;
+}
+
+@media only screen and (max-width:900px) {
+    .container{
+        flex-direction: column;
+        gap: 20px;
+        
+    }
+    .search-bar>input{
+        width: 500px;
+    }
+    
+}
